@@ -1,0 +1,57 @@
+:root {
+  --bg-deep: #071a14;
+  --bg: #0b2a20;
+  --bg-elevated: #113528;
+  --bg-panel: rgba(17, 53, 40, 0.72);
+  --line: rgba(126, 232, 192, 0.14);
+  --text: #e8f7f0;
+  --text-muted: #9bbdaf;
+  --accent: #3ddc97;
+  --accent-soft: #7ee8c0;
+  --warn: #f0c674;
+  --danger: #ff7b72;
+  --radius: 14px;
+  --font: 'Instrument Sans', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+  color-scheme: dark;
+  font-family: var(--font);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text);
+  background: var(--bg-deep);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+  background:
+    radial-gradient(ellipse 80% 50% at 10% -10%, rgba(61, 220, 151, 0.18), transparent 55%),
+    radial-gradient(ellipse 60% 40% at 90% 0%, rgba(126, 232, 192, 0.1), transparent 50%),
+    linear-gradient(180deg, #0b2a20 0%, #071a14 100%);
+  background-attachment: fixed;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
